@@ -1,5 +1,3 @@
----
-
 <p align="center">
   <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/colab-000000?style=for-the-badge&logo=googlecolab&logoColor=#3dc48f" />
