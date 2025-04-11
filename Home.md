@@ -13,7 +13,7 @@ This space documents all practical implementations of key AI algorithms using **
 |   [Lab 1](Lab-1---Water-Jug-Problem) | Water Jug Problem          |
 |           [Lab 2](Lab-2---DFS-&-DLS) | DFS & Depth Limited Search |
 | [Lab 3](Lab-3---Uniform-Cost-Search) | Uniform Cost Search        |
-|      [Lab 4](Lab-4---A-star--Search) | A\* Search Algorithm       |
+|       [Lab 4](Lab-4---A-star-Search) | A\* Search Algorithm       |
 |       [Lab 5](Lab-5---Hill-Climbing) | Hill Climbing              |
 |   [Lab 6](Lab-6---Minimax-Algorithm) | Minimax Algorithm          |
 |      [Lab 7](Lab-7---Graph-Coloring) | Graph Coloring             |
