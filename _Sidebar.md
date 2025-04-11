@@ -16,12 +16,11 @@
 
 #### 🔧 Setup & Environments
 
-- [[Environment Setup (Colab & Conda)]]
-- [[README]]
+- [[Repo Overview]]
 
 ---
 
 #### 📎 Resources
 
 - [[AI Lab Schedule]]
-- [[Useful Links]]
+- [[Useful Resources]]

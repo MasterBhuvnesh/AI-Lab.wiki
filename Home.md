@@ -32,7 +32,6 @@ You can get started quickly by setting up either of the environments and running
 
 ## 📎 Quick Links
 
-- [[Environment Setup (Colab & Conda)]]
-- [[README]]
+- [[Repo Overview]]
 - [[AI Lab Schedule]]
 - [[Useful Resources]]
