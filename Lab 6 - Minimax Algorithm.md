@@ -171,4 +171,8 @@ The optimal value is 2
 
 This implementation of the Minimax algorithm successfully computes the optimal value for the given game tree.
 
+### Open in Colab
+
+[![Open in Colab](https://img.shields.io/badge/Open%20in%20Colab-%23000000?style=for-the-badge&logo=googlecolab)](https://colab.research.google.com/github/MasterBhuvnesh/AI-Lab/blob/main/labs/LAB_6.ipynb)
+
 > Tags: `AI` `Minimax` `Game Tree` `Two Player Games` `Decision Making` `Tic Tac Toe` `Python`

@@ -104,4 +104,8 @@ Target reached: (2, 3)
 
 This sequence of steps successfully measures exactly 2 liters of water in Jug 1.
 
+## Open in Colab
+
+[![Open in Colab](https://img.shields.io/badge/Open%20in%20Colab-%23000000?style=for-the-badge&logo=googlecolab)](https://colab.research.google.com/github/MasterBhuvnesh/AI-Lab/blob/main/labs/LAB_1.ipynb)
+
 > Tags: `AI` `Python` `State Space Search` `Water Jug Problem` `BFS` `Search Problem`
