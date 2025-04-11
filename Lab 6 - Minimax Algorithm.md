@@ -170,3 +170,5 @@ The optimal value is 2
 - The optimal value represents the best possible outcome for the player, assuming the opponent plays optimally.
 
 This implementation of the Minimax algorithm successfully computes the optimal value for the given game tree.
+
+> Tags: `AI` `Minimax` `Game Tree` `Two Player Games` `Decision Making` `Tic Tac Toe` `Python`

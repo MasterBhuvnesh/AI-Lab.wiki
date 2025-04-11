@@ -158,3 +158,5 @@ The graph is represented as a dictionary where each key is a node, and the value
 - The visited nodes are tracked to avoid revisiting nodes unnecessarily.
 
 This implementation of UCS efficiently finds the shortest path from `S` to `G` in the given graph.
+
+> Tags: `AI` `UCS` `Uniform Cost Search` `Priority Queue` `Weighted Graph` `Shortest Path` `Python`

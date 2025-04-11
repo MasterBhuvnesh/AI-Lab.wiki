@@ -183,3 +183,5 @@ Visited Order: {1, 2, 3, 5, 6, 7}
 7. **Target Node 5 is found**: The traversal stops.
 
 Both algorithms successfully traverse the tree and find the target node while adhering to their respective constraints. The `main()` function organizes the execution of both DFS and DLS, making the code modular and easy to use.
+
+> Tags: `AI` `DFS` `DLS` `Tree Traversal` `Graph Search` `Depth-Limited Search` `Python`

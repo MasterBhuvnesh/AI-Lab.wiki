@@ -325,3 +325,5 @@ The heuristic function `misplace(start, goal)` calculates the number of misplace
 - The heuristic function plays a crucial role in guiding the search towards the goal state.
 
 This implementation of the Hill Climbing algorithm efficiently solves the sliding puzzle problem by minimizing the number of misplaced tiles at each step.
+
+> Tags: `AI` `Hill Climbing` `Local Search` `Heuristics` `Sliding Puzzle` `Optimization` `Python`

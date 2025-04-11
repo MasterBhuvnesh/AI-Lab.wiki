@@ -198,3 +198,5 @@ The heuristic function `heuristic(n)` provides an estimate of the cost from node
 - The `open_set` and `closed_set` help manage which nodes to explore and which have already been explored.
 
 This implementation of A\* Search efficiently finds the shortest path from `A` to `G` in the given graph.
+
+> Tags: `AI` `A* Search` `Heuristic Search` `Pathfinding` `Greedy Algorithms` `UCS` `Python`

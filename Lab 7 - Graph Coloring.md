@@ -182,3 +182,5 @@ The assigned colour for T is: Red
 - The choice of domain (colors) and the order of assignment can impact the efficiency and outcome of the algorithm.
 
 This implementation successfully solves the graph coloring problem for the given map of Australian regions using a simple constraint satisfaction approach.
+
+> Tags: `AI` `Graph Coloring` `Constraint Satisfaction` `Backtracking` `Map Coloring` `CSP` `Python`
